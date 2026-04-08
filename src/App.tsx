@@ -5,10 +5,10 @@
 
 import React, { useState } from 'react';
 import { GripVertical } from 'lucide-react';
-import { NodeData, ConnectionData, NodeType, LineStyleConfig } from './types';
+import { NodeData, ConnectionData, NodeType, LineStyleConfig, CanvasConfig } from './types';
 import { NodeConfig } from './config/nodes';
 import { Canvas } from './components/canvas/Canvas';
-import { TopToolbar } from './components/TopToolbar';
+import { TopToolbar } from './components/topToolBar';
 
 export default function App() {
   const [nodes, setNodes] = useState<NodeData[]>([]);

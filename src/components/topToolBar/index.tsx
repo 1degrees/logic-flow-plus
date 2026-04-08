@@ -1,5 +1,5 @@
 import React from 'react';
-import { LineStyleConfig, CanvasConfig } from '../types';
+import { LineStyleConfig, CanvasConfig } from '../../types';
 
 interface TopToolbarProps {
   lineStyle: LineStyleConfig;
