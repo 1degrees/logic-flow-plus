@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react';
-import { LinkLine } from '../../lib/linkLine';
+import { LinkLine } from '../linkLine';
 import { NodeData, LineStyleConfig } from '../../types';
 
 interface TempConnectionLineProps {
